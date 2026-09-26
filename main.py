@@ -3,6 +3,8 @@ import pygame, sys
 from settings import *
 from level import Level
 
+import utils.transport
+import utils.session
 class Game:
 	def __init__(self):
 		# Larger mixer buffer = fewer audio dropouts/crackle in the browser.
